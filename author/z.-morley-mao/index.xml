@@ -5,12 +5,20 @@
     <link>https://ry4nzhu.github.io/author/z.-morley-mao/</link>
       <atom:link href="https://ry4nzhu.github.io/author/z.-morley-mao/index.xml" rel="self" type="application/rss+xml" />
     <description>Z. Morley Mao</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>&amp;copy 2026</copyright><lastBuildDate>Mon, 10 Aug 2026 00:00:00 -0400</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>&amp;copy 2026</copyright><lastBuildDate>Tue, 01 Dec 2026 00:00:00 -0500</lastBuildDate>
     <image>
       <url>https://ry4nzhu.github.io/images/icon_hub546492b86e3e3fbc7224752fc7fbc1b_13306_512x512_fill_lanczos_center_2.png</url>
       <title>Z. Morley Mao</title>
       <link>https://ry4nzhu.github.io/author/z.-morley-mao/</link>
     </image>
+    
+    <item>
+      <title>CLAP: Contrastive Latent-space Prompt Optimization for End-to-end Autonomous Driving</title>
+      <link>https://ry4nzhu.github.io/publication/clap/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
+      <guid>https://ry4nzhu.github.io/publication/clap/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>RAO&#43;&#43;: Realistic Real-time Multi-vehicle Collaboration on Asynchronous Sensors</title>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>End-to-end Driving | Ruiyang Zhu&#39;s Home Page</title>
+    <link>https://ry4nzhu.github.io/tag/end-to-end-driving/</link>
+      <atom:link href="https://ry4nzhu.github.io/tag/end-to-end-driving/index.xml" rel="self" type="application/rss+xml" />
+    <description>End-to-end Driving</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>&amp;copy 2026</copyright><lastBuildDate>Tue, 01 Dec 2026 00:00:00 -0500</lastBuildDate>
+    <image>
+      <url>https://ry4nzhu.github.io/images/icon_hub546492b86e3e3fbc7224752fc7fbc1b_13306_512x512_fill_lanczos_center_2.png</url>
+      <title>End-to-end Driving</title>
+      <link>https://ry4nzhu.github.io/tag/end-to-end-driving/</link>
+    </image>
+    
+    <item>
+      <title>CLAP: Contrastive Latent-space Prompt Optimization for End-to-end Autonomous Driving</title>
+      <link>https://ry4nzhu.github.io/publication/clap/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
+      <guid>https://ry4nzhu.github.io/publication/clap/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

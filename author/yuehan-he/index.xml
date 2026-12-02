@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Yuehan He | Ruiyang Zhu&#39;s Home Page</title>
+    <link>https://ry4nzhu.github.io/author/yuehan-he/</link>
+      <atom:link href="https://ry4nzhu.github.io/author/yuehan-he/index.xml" rel="self" type="application/rss+xml" />
+    <description>Yuehan He</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>&amp;copy 2026</copyright><lastBuildDate>Tue, 01 Dec 2026 00:00:00 -0500</lastBuildDate>
+    <image>
+      <url>https://ry4nzhu.github.io/images/icon_hub546492b86e3e3fbc7224752fc7fbc1b_13306_512x512_fill_lanczos_center_2.png</url>
+      <title>Yuehan He</title>
+      <link>https://ry4nzhu.github.io/author/yuehan-he/</link>
+    </image>
+    
+    <item>
+      <title>CLAP: Contrastive Latent-space Prompt Optimization for End-to-end Autonomous Driving</title>
+      <link>https://ry4nzhu.github.io/publication/clap/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
+      <guid>https://ry4nzhu.github.io/publication/clap/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
